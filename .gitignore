@@ -104,8 +104,10 @@ ehthumbs.db
 Thumbs.db
 
 # ==========================================
-# Nix / Direnv
+# Local Scratch & Rogue Testing (Never push to remote)
 # ==========================================
+helping_test/tests/
+
 result
 result-*
 .direnv/
